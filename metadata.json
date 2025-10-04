@@ -1,0 +1,5 @@
+{
+  "name": "Kretz FM Synthesizer",
+  "description": "An advanced web-based FM synthesizer and sequencer built with React, TypeScript, and Tone.js. Create, save, and render complex sounds and musical patterns directly in your browser.",
+  "requestFramePermissions": []
+}
